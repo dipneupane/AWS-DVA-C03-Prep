@@ -1,1 +1,2 @@
-# Useful resources to pass "AWS Developer Associate" certification on 2025
+# AWS Certified Developer Associate
+## one month preparation guide for 2025
